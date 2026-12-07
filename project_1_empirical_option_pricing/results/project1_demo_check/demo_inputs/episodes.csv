@@ -1,0 +1,4 @@
+episode,entry,exit,root,expiry,strike,right
+example_1,2025-04-04,2025-04-08,SPX,2025-05-16,5500,call
+example_2,2025-04-09,2025-04-11,SPX,2025-06-20,5400,put
+example_3,2025-04-14,2025-04-16,SPX,2025-09-19,5600,call

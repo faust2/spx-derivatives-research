@@ -1,0 +1,78 @@
+{
+  "date": "2026-09-04",
+  "four_dtes": [
+    42,
+    77,
+    105,
+    168
+  ],
+  "dense_dtes": [
+    42,
+    77,
+    105,
+    133,
+    168
+  ],
+  "lower_k": -0.17626109595486567,
+  "upper_k": 0.08820827253511529,
+  "sensitivity": {
+    "four expiries": {
+      "compared": 24341,
+      "core": 24341,
+      "median": 0.2843994939090738,
+      "p95": 3.50577176723636
+    },
+    "denser expiries": {
+      "compared": 24341,
+      "core": 24341,
+      "median": 0.5646682032599437,
+      "p95": 2.171141182293673
+    }
+  },
+  "fits": [
+    {
+      "date": "2026-09-04",
+      "panel": "four expiries",
+      "fit": "baseline",
+      "inside": 888,
+      "quotes": 888,
+      "max_breach": 0.0,
+      "midpoint_mae": 0.06502849648509496,
+      "weighted_midpoint_error": 83.63213528919907,
+      "violations": 0
+    },
+    {
+      "date": "2026-09-04",
+      "panel": "four expiries",
+      "fit": "expiry finer",
+      "inside": 888,
+      "quotes": 888,
+      "max_breach": 0.0,
+      "midpoint_mae": 0.06642432640224416,
+      "weighted_midpoint_error": 83.59647833351573,
+      "violations": 0
+    },
+    {
+      "date": "2026-09-04",
+      "panel": "denser expiries",
+      "fit": "baseline",
+      "inside": 958,
+      "quotes": 984,
+      "max_breach": 0.2204326502553613,
+      "midpoint_mae": 0.5328980064382753,
+      "weighted_midpoint_error": 699.0814106038708,
+      "violations": 0
+    },
+    {
+      "date": "2026-09-04",
+      "panel": "denser expiries",
+      "fit": "expiry finer",
+      "inside": 984,
+      "quotes": 984,
+      "max_breach": 0.0,
+      "midpoint_mae": 0.06509341103937144,
+      "weighted_midpoint_error": 89.6212773493419,
+      "violations": 0
+    }
+  ]
+}

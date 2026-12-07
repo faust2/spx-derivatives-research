@@ -1,0 +1,16 @@
+{
+  "data_kind": "historical",
+  "checks": [
+    {
+      "name": "Numerical regression tests",
+      "status": "PASS",
+      "detail": "Pricing identities, spot delta and PDE refinement checks passed."
+    },
+    {
+      "name": "Input files and predeclared study plan",
+      "status": "BLOCKED",
+      "detail": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\Christopher\\\\Desktop\\\\spx-hedging\\\\historical_plan.json'"
+    }
+  ],
+  "status": "BLOCKED — evidence is missing"
+}

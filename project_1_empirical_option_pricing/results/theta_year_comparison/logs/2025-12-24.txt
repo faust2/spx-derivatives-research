@@ -1,0 +1,4 @@
+usage: calibrate_snapshots.py [-h] --sessions SESSIONS --options OPTIONS
+                              --index INDEX --output OUTPUT --rate RATE
+                              --dividend-yield DIVIDEND_YIELD
+calibrate_snapshots.py: error: 2025-12-24: calibration needs at least 10 eligible quotes, five strikes and two maturities.

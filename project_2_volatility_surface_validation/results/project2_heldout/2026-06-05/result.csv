@@ -1,0 +1,3 @@
+date,expiry,days_to_expiry,model,training_expiries,estimated_forward,training_quotes,training_inside,spline_grid_violations,quote_count,inside,mae,rmse,mean_outside,max_outside
+2026-06-05,2026-09-18,105,Constrained spline,4,7430.597674834596,1064,1064,0,268,268,0.6925706538713088,0.7746777102556258,0.0,0.0
+2026-06-05,2026-09-18,105,Linear total variance,4,7430.597674834596,1064,1064,0,268,268,0.6546536826500611,0.7987625890132718,0.0,0.0

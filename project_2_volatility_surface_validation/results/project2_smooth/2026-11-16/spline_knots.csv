@@ -1,0 +1,64 @@
+fit,coordinate,knot_index,value
+baseline,strike_over_forward,0,0.8376220796343496
+baseline,strike_over_forward,1,0.8376220796343496
+baseline,strike_over_forward,2,0.8376220796343496
+baseline,strike_over_forward,3,0.8376220796343496
+baseline,strike_over_forward,4,0.8596880655239195
+baseline,strike_over_forward,5,0.8817540514134895
+baseline,strike_over_forward,6,0.9038200373030594
+baseline,strike_over_forward,7,0.9258860231926292
+baseline,strike_over_forward,8,0.9479520090821992
+baseline,strike_over_forward,9,0.9700179949717691
+baseline,strike_over_forward,10,0.9920839808613391
+baseline,strike_over_forward,11,1.0141499667509088
+baseline,strike_over_forward,12,1.0362159526404788
+baseline,strike_over_forward,13,1.0582819385300488
+baseline,strike_over_forward,14,1.0803479244196186
+baseline,strike_over_forward,15,1.1024139103091886
+baseline,strike_over_forward,16,1.1024139103091886
+baseline,strike_over_forward,17,1.1024139103091886
+baseline,strike_over_forward,18,1.1024139103091886
+baseline,years,0,0.08767123287671233
+baseline,years,1,0.08767123287671233
+baseline,years,2,0.08767123287671233
+baseline,years,3,0.08767123287671233
+baseline,years,4,0.5095890410958904
+baseline,years,5,0.5095890410958904
+baseline,years,6,0.5095890410958904
+baseline,years,7,0.5095890410958904
+finer knots,strike_over_forward,0,0.8376220796343496
+finer knots,strike_over_forward,1,0.8376220796343496
+finer knots,strike_over_forward,2,0.8376220796343496
+finer knots,strike_over_forward,3,0.8376220796343496
+finer knots,strike_over_forward,4,0.8508616711680916
+finer knots,strike_over_forward,5,0.8641012627018335
+finer knots,strike_over_forward,6,0.8773408542355755
+finer knots,strike_over_forward,7,0.8905804457693174
+finer knots,strike_over_forward,8,0.9038200373030594
+finer knots,strike_over_forward,9,0.9170596288368014
+finer knots,strike_over_forward,10,0.9302992203705432
+finer knots,strike_over_forward,11,0.9435388119042852
+finer knots,strike_over_forward,12,0.9567784034380271
+finer knots,strike_over_forward,13,0.9700179949717691
+finer knots,strike_over_forward,14,0.9832575865055111
+finer knots,strike_over_forward,15,0.996497178039253
+finer knots,strike_over_forward,16,1.0097367695729949
+finer knots,strike_over_forward,17,1.0229763611067368
+finer knots,strike_over_forward,18,1.0362159526404788
+finer knots,strike_over_forward,19,1.0494555441742208
+finer knots,strike_over_forward,20,1.0626951357079628
+finer knots,strike_over_forward,21,1.0759347272417046
+finer knots,strike_over_forward,22,1.0891743187754466
+finer knots,strike_over_forward,23,1.1024139103091886
+finer knots,strike_over_forward,24,1.1024139103091886
+finer knots,strike_over_forward,25,1.1024139103091886
+finer knots,strike_over_forward,26,1.1024139103091886
+finer knots,years,0,0.08767123287671233
+finer knots,years,1,0.08767123287671233
+finer knots,years,2,0.08767123287671233
+finer knots,years,3,0.08767123287671233
+finer knots,years,4,0.29863013698630136
+finer knots,years,5,0.5095890410958904
+finer knots,years,6,0.5095890410958904
+finer knots,years,7,0.5095890410958904
+finer knots,years,8,0.5095890410958904

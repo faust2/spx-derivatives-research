@@ -1,0 +1,87 @@
+{
+  "data_kind": "synthetic",
+  "holdout_start": "2025-04-04",
+  "rate": 0.04,
+  "dividend_yield": 0.015,
+  "multiplier": 100.0,
+  "metrics": [
+    {
+      "scenario": "base",
+      "model": "Black\u2013Scholes",
+      "episodes": 3,
+      "mean_pnl_usd": -458.8041749764234,
+      "rmse_from_zero_usd": 1139.6344857271151,
+      "pnl_std_usd": 1277.6534096240907,
+      "pnl_10th_percentile_usd": -1355.6270707147662,
+      "mean_turnover_shares": 1010.9452635283691,
+      "mean_spy_spread_cost_usd": 20.218905270548994
+    },
+    {
+      "scenario": "double_spy_spread",
+      "model": "Black\u2013Scholes",
+      "episodes": 3,
+      "mean_pnl_usd": -479.0262293597334,
+      "rmse_from_zero_usd": 1148.290078948353,
+      "pnl_std_usd": 1278.145518121828,
+      "pnl_10th_percentile_usd": -1378.0967006730789,
+      "mean_turnover_shares": 1010.9452635283691,
+      "mean_spy_spread_cost_usd": 40.43781054120759
+    },
+    {
+      "scenario": "every_other_session",
+      "model": "Black\u2013Scholes",
+      "episodes": 3,
+      "mean_pnl_usd": -370.55278594837483,
+      "rmse_from_zero_usd": 951.6767585099896,
+      "pnl_std_usd": 1073.5776302955312,
+      "pnl_10th_percentile_usd": -995.2461072718725,
+      "mean_turnover_shares": 986.925733796748,
+      "mean_spy_spread_cost_usd": 19.73851467591701
+    },
+    {
+      "scenario": "base",
+      "model": "Heston",
+      "episodes": 3,
+      "mean_pnl_usd": -339.34323884408997,
+      "rmse_from_zero_usd": 861.0426538051262,
+      "pnl_std_usd": 969.2063386523355,
+      "pnl_10th_percentile_usd": -966.3783868148108,
+      "mean_turnover_shares": 1043.1632938149912,
+      "mean_spy_spread_cost_usd": 20.86326587628085
+    },
+    {
+      "scenario": "double_spy_spread",
+      "model": "Heston",
+      "episodes": 3,
+      "mean_pnl_usd": -360.20976465648465,
+      "rmse_from_zero_usd": 868.5630036066731,
+      "pnl_std_usd": 967.9751675639972,
+      "pnl_10th_percentile_usd": -989.5187759237422,
+      "mean_turnover_shares": 1043.1632938149912,
+      "mean_spy_spread_cost_usd": 41.72653175267522
+    },
+    {
+      "scenario": "every_other_session",
+      "model": "Heston",
+      "episodes": 3,
+      "mean_pnl_usd": -254.65376655200575,
+      "rmse_from_zero_usd": 709.0249476219093,
+      "pnl_std_usd": 810.4330652784914,
+      "pnl_10th_percentile_usd": -805.5794982522493,
+      "mean_turnover_shares": 1019.0419272588346,
+      "mean_spy_spread_cost_usd": 20.380838545158156
+    },
+    {
+      "scenario": "base",
+      "model": "Heston PDE",
+      "episodes": 1,
+      "mean_pnl_usd": -993.8992999142502,
+      "rmse_from_zero_usd": 993.8992999142502,
+      "pnl_std_usd": null,
+      "pnl_10th_percentile_usd": -993.8992999142502,
+      "mean_turnover_shares": 1273.9130515670913,
+      "mean_spy_spread_cost_usd": 25.478261031318652
+    }
+  ],
+  "note": "Descriptive paired results. Daily pricing errors measure fit to contemporaneous quotes."
+}

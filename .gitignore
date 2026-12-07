@@ -10,8 +10,6 @@ venv/
 # Local market data and derived results: review redistribution rights before publishing.
 /data/*
 !/data/README.md
-**/results/*
-!**/results/README.md
 # Additional generated runs and temporary files
 **/pilot_demo/
 **/comparison_inputs/
