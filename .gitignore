@@ -1,0 +1,23 @@
+# Python / local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.DS_Store
+# Local market data and derived results: review redistribution rights before publishing.
+/data/*
+!/data/README.md
+**/results/*
+!**/results/README.md
+# Additional generated runs and temporary files
+**/pilot_demo/
+**/comparison_inputs/
+**/comparison_results/
+**/historical_inputs/
+**/historical_plan.json
+*.log
+*.partial
+ledger.csv

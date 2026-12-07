@@ -1,0 +1,4 @@
+-r requirements.txt
+thetadata
+polars
+tzdata
